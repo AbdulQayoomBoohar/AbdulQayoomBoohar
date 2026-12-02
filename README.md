@@ -1,1 +1,48 @@
-PGgxIGFsaWduPSJjZW50ZXIiPkhpLCBJJ20gQWJkdWwgUWF5b29tIEJvb2hhcjwvaDE+Cgo8cCBhbGlnbj0iY2VudGVyIj4KICA8Yj5BdXRvbWF0aW9uIGRldmVsb3BlciAmIEFQSSBidWlsZGVyPC9iPjxicj4KICBJIGJ1aWxkIGJyb3dzZXItYXV0b21hdGlvbiB0b29scywgbGVhbiBBUElzIHdpdGggYmlsbGluZywgYW5kIFRlcm11eC9BbmRyb2lkIHRvb2xpbmcuCjwvcD4KCjxwIGFsaWduPSJjZW50ZXIiPgogIDxhIGhyZWY9Imh0dHBzOi8vc2tpcGNoYS5vbmxpbmUiPnNraXBjaGEub25saW5lPC9hPiDigKIKICA8YSBocmVmPSJodHRwczovL3Bha3dlYi5kZXYiPnBha3dlYi5kZXY8L2E+IOKAogogIDxhIGhyZWY9Imh0dHBzOi8vdC5tZS9za2lwY2hhc3VwcG9ydCI+VGVsZWdyYW08L2E+IOKAogogIDxhIGhyZWY9Imh0dHBzOi8vZ2l0aHViLmNvbS9BYmR1bFFheW9vbUJvb2hhciI+R2l0SHViPC9hPgo8L3A+CgotLS0KCiMjIFdoYXQgSSBidWlsZAoKKipbU2tpcGNoYV0oaHR0cHM6Ly9za2lwY2hhLm9ubGluZSkqKiDigJQgYSBjYXB0Y2hhLXNvbHZpbmcgQVBJLCAyY2FwdGNoYS1jb21wYXRpYmxlLCB3aXRoIDIxIGxpdmUgbWV0aG9kczogVHVybnN0aWxlLCBoQ2FwdGNoYSwgcmVDQVBUQ0hBLCBJY29uQ2FwdGNoYSwgU2xpZGVyLCBSb3RhdGlvbiwgcENhcHRjaGEsIFNob3J0bGluaywgQWRDb2lucywgQWRzTGFiLCBNYXRjaCBJY29uLCBWVHVybiwgTW9uc3RlckZhdWNldCwgRmF1Y2V0UGF5TWUsIFBsYXlOWEMsIEx1Y2t5V2F0Y2gsIFJvbGxlckNvaW4sIEFudGlCb3RMaW5rcywgVGV4dENhcHRjaGEsIFdBRiBDYXB0Y2hhIGFuZCBFYXJuTG9vcC4gRnJvbSAwLjIwIHRva2VucyBwZXIgc29sdmUuCgoqKkJyb3dzZXIgYXV0b21hdGlvbioqIOKAlCBQbGF5d3JpZ2h0IC8gbm9kcml2ZXIgc29sdmVycyBhbmQgYm90cyBydW5uaW5nIGluIHByb2R1Y3Rpb24gb24gbGVhbiBWUFMgaG9zdHMuCgoqKlRlcm11eCB0b29saW5nKiog4oCUIENocm9taXVtIHBhY2thZ2luZyBhbmQgYXV0b21hdGlvbiBlbnZpcm9ubWVudHMgZm9yIEFuZHJvaWQuCgojIyBGZWF0dXJlZCBwcm9qZWN0cwoKfCBQcm9qZWN0IHwgV2hhdCBpdCBpcyB8CnwtLS0tLS0tLS18LS0tLS0tLS0tLS0tfAp8IFtza2lwY2hhLm9ubGluZV0oaHR0cHM6Ly9za2lwY2hhLm9ubGluZSkgfCBDYXB0Y2hhLXNvbHZpbmcgQVBJLCAyMSBtZXRob2RzLCAyY2FwdGNoYS1jb21wYXRpYmxlIHwKfCBbbGF1bmNoZXJdKGh0dHBzOi8vZ2l0aHViLmNvbS9BYmR1bFFheW9vbUJvb2hhci9sYXVuY2hlcikgfCBCLkEuUyBCb3QgTWFuYWdlciBWMi4wIOKAlCBzaG9ydGxpbmsgYnlwYXNzLCBQVEMsIGZhdWNldHMgYW5kIGNhcHRjaGEgc29sdmluZyB8CnwgW3Rlcm11eGNocm9taXVtXShodHRwczovL2dpdGh1Yi5jb20vQWJkdWxRYXlvb21Cb29oYXIvdGVybXV4Y2hyb21pdW0pIHwgQ2hyb21pdW0gdjE0NiBmb3IgVGVybXV4IChhYXJjaDY0KSB3aXRoIGEgb25lLWNvbW1hbmQgYXV0b21hdGlvbiBzZXR1cCB8CnwgW3Rvb2xzXShodHRwczovL2dpdGh1Yi5jb20vQWJkdWxRYXlvb21Cb29oYXIvdG9vbHMpIHwgRXNzZW50aWFsIHRvb2xzIGFuZCB1dGlsaXRpZXMsIGluY2wuIHRoZSBJbnZlc3RseSBBbmRyb2lkIGFwcCAoS290bGluKSB8CnwgW3Bha3dlYl0oaHR0cHM6Ly9naXRodWIuY29tL0FiZHVsUWF5b29tQm9vaGFyL3Bha3dlYikgfCBQZXJzb25hbCBwb3J0Zm9saW8sIEdvLCBsaXZlIGF0IHBha3dlYi5kZXYgfAoKIyMgVGVjaAoKUHl0aG9uIOKAoiBHbyDigKIgS290bGluIOKAoiBQbGF5d3JpZ2h0IOKAoiBub2RyaXZlciDigKIgTGludXggLyBWUFMgYWRtaW5pc3RyYXRpb24g4oCiIFJFU1QgQVBJcyDigKIgUG9zdGdyZVNRTCDigKIgVGVybXV4CgojIyBHaXRIdWIgc3RhdHMKCjxwIGFsaWduPSJjZW50ZXIiPgogIDxpbWcgc3JjPSJodHRwczovL2dpdGh1Yi1yZWFkbWUtc3RhdHMudmVyY2VsLmFwcC9hcGk/dXNlcm5hbWU9QWJkdWxRYXlvb21Cb29oYXImc2hvd19pY29ucz10cnVlJnRoZW1lPXRva3lvbmlnaHQiIGFsdD0iR2l0SHViIHN0YXRzIiAvPgogIDxpbWcgc3JjPSJodHRwczovL2dpdGh1Yi1yZWFkbWUtc3RhdHMudmVyY2VsLmFwcC9hcGkvdG9wLWxhbmdzLz91c2VybmFtZT1BYmR1bFFheW9vbUJvb2hhciZsYXlvdXQ9Y29tcGFjdCZ0aGVtZT10b2t5b25pZ2h0IiBhbHQ9IlRvcCBsYW5ndWFnZXMiIC8+CjwvcD4KCi0tLQoKPHAgYWxpZ249ImNlbnRlciI+PGk+QnVpbGRpbmcgbGVhbiBzeXN0ZW1zIHRoYXQgcHVuY2ggYWJvdmUgdGhlaXIgd2VpZ2h0LjwvaT48L3A+Cg==
+<h1 align="center">Hi, I'm Abdul Qayoom Boohar</h1>
+
+<p align="center">
+  <b>Automation developer & API builder</b><br>
+  I build browser-automation tools, lean APIs with billing, and Termux/Android tooling.
+</p>
+
+<p align="center">
+  <a href="https://skipcha.online">skipcha.online</a> •
+  <a href="https://pakweb.dev">pakweb.dev</a> •
+  <a href="https://t.me/skipchasupport">Telegram</a> •
+  <a href="https://github.com/AbdulQayoomBoohar">GitHub</a>
+</p>
+
+---
+
+## What I build
+
+**[Skipcha](https://skipcha.online)** — a captcha-solving API, 2captcha-compatible, with 21 live methods: Turnstile, hCaptcha, reCAPTCHA, IconCaptcha, Slider, Rotation, pCaptcha, Shortlink, AdCoins, AdsLab, Match Icon, VTurn, MonsterFaucet, FaucetPayMe, PlayNXC, LuckyWatch, RollerCoin, AntiBotLinks, TextCaptcha, WAF Captcha and EarnLoop. From 0.20 tokens per solve.
+
+**Browser automation** — Playwright / nodriver solvers and bots running in production on lean VPS hosts.
+
+**Termux tooling** — Chromium packaging and automation environments for Android.
+
+## Featured projects
+
+| Project | What it is |
+|---------|------------|
+| [skipcha.online](https://skipcha.online) | Captcha-solving API, 21 methods, 2captcha-compatible |
+| [launcher](https://github.com/AbdulQayoomBoohar/launcher) | B.A.S Bot Manager V2.0 — shortlink bypass, PTC, faucets and captcha solving |
+| [termuxchromium](https://github.com/AbdulQayoomBoohar/termuxchromium) | Chromium v146 for Termux (aarch64) with a one-command automation setup |
+| [tools](https://github.com/AbdulQayoomBoohar/tools) | Essential tools and utilities, incl. the Investly Android app (Kotlin) |
+| [pakweb](https://github.com/AbdulQayoomBoohar/pakweb) | Personal portfolio, Go, live at pakweb.dev |
+
+## Tech
+
+Python • Go • Kotlin • Playwright • nodriver • Linux / VPS administration • REST APIs • PostgreSQL • Termux
+
+## GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AbdulQayoomBoohar&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulQayoomBoohar&layout=compact&theme=tokyonight" alt="Top languages" />
+</p>
+
+---
+
+<p align="center"><i>Building lean systems that punch above their weight.</i></p>
