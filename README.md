@@ -1,48 +1,67 @@
 <h1 align="center">Hi, I'm Abdul Qayoom Boohar</h1>
 
 <p align="center">
-  <b>Automation developer & API builder</b><br>
+  <b>Automation Developer & API Builder</b><br>
   I build browser-automation tools, lean APIs with billing, and Termux/Android tooling.
 </p>
 
 <p align="center">
-  <a href="https://skipcha.online">skipcha.online</a> •
-  <a href="https://pakweb.dev">pakweb.dev</a> •
-  <a href="https://t.me/skipchasupport">Telegram</a> •
-  <a href="https://github.com/AbdulQayoomBoohar">GitHub</a>
+  <a href="https://skipcha.online"><img src="https://img.shields.io/badge/Skipcha-skipcha.online-2ea44f" alt="Skipcha"></a>
+  <a href="https://pakweb.dev"><img src="https://img.shields.io/badge/Portfolio-pakweb.dev-0078d4" alt="Portfolio"></a>
+  <a href="https://t.me/skipchasupport"><img src="https://img.shields.io/badge/Telegram-@skipchasupport-26a5e4" alt="Telegram"></a>
+  <a href="https://github.com/AbdulQayoomBoohar"><img src="https://img.shields.io/badge/GitHub-AbdulQayoomBoohar-181717?logo=github" alt="GitHub"></a>
 </p>
 
 ---
 
-## What I build
+## About Me
 
-**[Skipcha](https://skipcha.online)** — a captcha-solving API, 2captcha-compatible, with 21 live methods: Turnstile, hCaptcha, reCAPTCHA, IconCaptcha, Slider, Rotation, pCaptcha, Shortlink, AdCoins, AdsLab, Match Icon, VTurn, MonsterFaucet, FaucetPayMe, PlayNXC, LuckyWatch, RollerCoin, AntiBotLinks, TextCaptcha, WAF Captcha and EarnLoop. From 0.20 tokens per solve.
+I'm a developer from Pakistan. I run a live captcha-solving API used by real customers, and I build the automation behind it — browser solvers, billing, and the servers they run on. I like lean systems that do a lot with a little: small VPS boxes, fast APIs, and tools that just work.
 
-**Browser automation** — Playwright / nodriver solvers and bots running in production on lean VPS hosts.
+## Flagship Project — Skipcha
 
-**Termux tooling** — Chromium packaging and automation environments for Android.
+**[skipcha.online](https://skipcha.online)** is a captcha-solving API, 2captcha-compatible, with 21 live methods and per-solve billing. It runs in production on lean VPS hosts with its own key management, rate limiting, and payment flow.
 
-## Featured projects
+**Methods:** Turnstile, hCaptcha, reCAPTCHA, IconCaptcha, Slider, Rotation, pCaptcha, Shortlink, AdCoins, AdsLab, Match Icon, VTurn, MonsterFaucet, FaucetPayMe, PlayNXC, LuckyWatch, RollerCoin, AntiBotLinks, TextCaptcha, WAF Captcha, EarnLoop.
 
-| Project | What it is |
-|---------|------------|
-| [skipcha.online](https://skipcha.online) | Captcha-solving API, 21 methods, 2captcha-compatible |
-| [launcher](https://github.com/AbdulQayoomBoohar/launcher) | B.A.S Bot Manager V2.0 — shortlink bypass, PTC, faucets and captcha solving |
-| [termuxchromium](https://github.com/AbdulQayoomBoohar/termuxchromium) | Chromium v146 for Termux (aarch64) with a one-command automation setup |
-| [tools](https://github.com/AbdulQayoomBoohar/tools) | Essential tools and utilities, incl. the Investly Android app (Kotlin) |
-| [pakweb](https://github.com/AbdulQayoomBoohar/pakweb) | Personal portfolio, Go, live at pakweb.dev |
+**Pricing:** from 0.20 tokens per solve. 1 USDT = 10,000 tokens.
 
-## Tech
+## Projects
 
-Python • Go • Kotlin • Playwright • nodriver • Linux / VPS administration • REST APIs • PostgreSQL • Termux
+| Project | What it is | Tech |
+|---------|------------|------|
+| [skipcha.online](https://skipcha.online) | Captcha-solving API, 21 methods, 2captcha-compatible | Go, Python, PostgreSQL |
+| [pakweb](https://github.com/AbdulQayoomBoohar/pakweb) | Personal portfolio, live at pakweb.dev | Go |
+| [launcher](https://github.com/AbdulQayoomBoohar/launcher) | B.A.S Bot Manager V2.0 — shortlink bypass, PTC, faucets and captcha solving | Python |
+| [termuxchromium](https://github.com/AbdulQayoomBoohar/termuxchromium) | Chromium v146 for Termux (aarch64) with a one-command automation setup | Python, Termux |
+| [tools](https://github.com/AbdulQayoomBoohar/tools) | Essential tools and utilities, incl. the Investly Android app | Kotlin |
 
-## GitHub stats
+## Tech Stack
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AbdulQayoomBoohar&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulQayoomBoohar&layout=compact&theme=tokyonight" alt="Top languages" />
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white" alt="Playwright">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Termux-000000?logo=android&logoColor=white" alt="Termux">
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare">
+</p>
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AbdulQayoomBoohar&show_icons=true&theme=tokyonight" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulQayoomBoohar&layout=compact&theme=tokyonight" alt="Top languages">
 </p>
 
 ---
+
+## Get in Touch
+
+- Website: [skipcha.online](https://skipcha.online)
+- Portfolio: [pakweb.dev](https://pakweb.dev)
+- Telegram: [@skipchasupport](https://t.me/skipchasupport)
 
 <p align="center"><i>Building lean systems that punch above their weight.</i></p>
