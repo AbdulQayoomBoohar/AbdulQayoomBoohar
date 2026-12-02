@@ -52,8 +52,13 @@ I'm a developer from Pakistan. I run a live captcha-solving API used by real cus
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AbdulQayoomBoohar&show_icons=true&theme=tokyonight" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulQayoomBoohar&layout=compact&theme=tokyonight" alt="Top languages">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdulQayoomBoohar&theme=tokyonight" alt="GitHub profile details">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbdulQayoomBoohar&theme=tokyonight" alt="GitHub stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbdulQayoomBoohar&theme=tokyonight" alt="Repos per language">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbdulQayoomBoohar&theme=tokyonight" alt="Most commit language">
 </p>
 
 ---
