@@ -1,43 +1,42 @@
-<h1 align="center">Hi, I'm Abdul Qayoom Boohar</h1>
+## Hello there, I'm Abdul Qayoom
 
-<p align="center">
-  <b>AI Engineer & Web / Automation Developer</b><br>
-  I fine-tune vision models, build live APIs and bots, and run the servers behind them.
+**AI Engineer / Web / Automation / Cloud Engineer**
+
+- I'm currently working on: **Skipcha API**, AI vision models and Telegram bots
+- I'm currently building: **Skipcha Terminal** — Android terminal app with Ubuntu proot
+- Ask me about: AI fine-tuning, Python, Go, Laravel, AWS, Oracle Cloud, Cloudflare, Docker, Telegram bots, REST APIs, OSINT
+- I run live services 24/7 for real users, on lean VPS servers
+- Based in Pakistan
+
+| My Website | My Portfolio | Contact |
+|---|---|---|
+| **[Skipcha](https://skipcha.online)** | **[pakweb.dev](https://pakweb.dev)** | **[Telegram](https://t.me/skipchasupport)** |
+
+**Contact me:**
+
+<p>
+  <a href="https://t.me/skipchasupport"><img src="https://img.shields.io/badge/Telegram-@skipchasupport-26a5e4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://x.com/pakwebdev"><img src="https://img.shields.io/badge/X-@pakwebdev-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://facebook.com/abdulqayoombooharpage"><img src="https://img.shields.io/badge/Facebook-Page-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://pakweb.dev"><img src="https://img.shields.io/badge/Portfolio-pakweb.dev-0078d4?style=flat-square" alt="Portfolio"></a>
 </p>
 
-<p align="center">
-  <a href="https://skipcha.online"><img src="https://img.shields.io/badge/Skipcha-skipcha.online-2ea44f" alt="Skipcha"></a>
-  <a href="https://pakweb.dev"><img src="https://img.shields.io/badge/Portfolio-pakweb.dev-0078d4" alt="Portfolio"></a>
-  <a href="https://t.me/skipchasupport"><img src="https://img.shields.io/badge/Telegram-@skipchasupport-26a5e4" alt="Telegram"></a>
-  <a href="https://x.com/pakwebdev"><img src="https://img.shields.io/badge/X-@pakwebdev-000000?logo=x" alt="X"></a>
-  <a href="https://github.com/AbdulQayoomBoohar"><img src="https://img.shields.io/badge/GitHub-AbdulQayoomBoohar-181717?logo=github" alt="GitHub"></a>
-</p>
+**Toolset**
 
----
-
-## About Me
-
-I'm a developer from Pakistan. I run a live captcha-solving API used by real customers, fine-tune vision models and put them in production, and build the automation behind it all — datasets, labelling, ONNX models, browser automation, billing, bots and the servers they run on. I like lean systems that do a lot with a little: small VPS boxes, fast APIs, and tools that just work.
-
-**AI work:** fine-tuning vision models, dataset collection & labelling, synthetic data, ONNX export & optimisation, fast CPU inference, training on Colab / Kaggle GPU, LLM and vision-LLM integration, AI support agents.
-
-## Flagship Project — Skipcha
-
-**[skipcha.online](https://skipcha.online)** is a captcha-solving API, 2captcha-compatible, with 22+ live methods and per-solve billing. It runs in production on lean VPS hosts with its own key management, rate limiting, and payment flow.
-
-**Methods include:** Turnstile, hCaptcha, reCAPTCHA, IconCaptcha, Slider, Rotation, pCaptcha, Shortlink, AdCoins, AdsLab, Match Icon, VTurn, MonsterFaucet, FaucetPayMe, PlayNXC, LuckyWatch, RollerCoin, AntiBotLinks, TextCaptcha, WAF Captcha, EarnLoop and more.
-
-**Pricing:** from 0.20 tokens per solve. 1 USDT = 10,000 tokens.
-
-## Projects
-
-| Project | What it is | Tech |
-|---------|------------|------|
-| [skipcha.online](https://skipcha.online) | Captcha-solving API, 22+ methods, 2captcha-compatible | Go, Python, PostgreSQL |
-| [pakweb](https://github.com/AbdulQayoomBoohar/pakweb) | Personal portfolio, live at pakweb.dev | Go |
-| [launcher](https://github.com/AbdulQayoomBoohar/launcher) | B.A.S Bot Manager V2.0 — shortlink bypass, PTC, faucets and captcha solving | Python |
-| [termuxchromium](https://github.com/AbdulQayoomBoohar/termuxchromium) | Chromium v146 for Termux (aarch64) with a one-command automation setup | Python, Termux |
-| [tools](https://github.com/AbdulQayoomBoohar/tools) | Essential tools and utilities, incl. the Investly Android app | Kotlin |
+| Category | Tools |
+|---|---|
+| AI / Machine Learning | <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX"> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab"> <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"> <img src="https://img.shields.io/badge/Fine--Tuning-24292f?style=flat-square" alt="Fine-Tuning"> <img src="https://img.shields.io/badge/Datasets%20%26%20Labelling-24292f?style=flat-square" alt="Datasets & Labelling"> <img src="https://img.shields.io/badge/LLM%20Integration-24292f?style=flat-square" alt="LLM Integration"> |
+| Cloud Engineering | <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"> <img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white" alt="AWS EC2"> <img src="https://img.shields.io/badge/CloudFront-8C4FFF?style=flat-square&logo=amazoncloudfront&logoColor=white" alt="CloudFront"> <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Cloud"> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare"> <img src="https://img.shields.io/badge/Koyeb-24292f?style=flat-square" alt="Koyeb"> <img src="https://img.shields.io/badge/CDN%20%26%20Origin%20Setup-24292f?style=flat-square" alt="CDN & Origin Setup"> |
+| Automation Tooling | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"> <img src="https://img.shields.io/badge/Telegram%20Bots-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bots"> <img src="https://img.shields.io/badge/Cron%20Jobs-24292f?style=flat-square" alt="Cron Jobs"> <img src="https://img.shields.io/badge/Watchdogs-24292f?style=flat-square" alt="Watchdogs"> <img src="https://img.shields.io/badge/Web%20Scraping-24292f?style=flat-square" alt="Web Scraping"> <img src="https://img.shields.io/badge/Browser%20Automation-24292f?style=flat-square" alt="Browser Automation"> |
+| SysOps | <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=white" alt="Linux"> <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu"> <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/systemd-24292f?style=flat-square" alt="systemd"> <img src="https://img.shields.io/badge/SSH%20Tunnels-24292f?style=flat-square" alt="SSH Tunnels"> <img src="https://img.shields.io/badge/iptables%20/%20Firewall-24292f?style=flat-square" alt="iptables / Firewall"> |
+| Programming / Backend | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel"> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/REST%20APIs-2ea44f?style=flat-square" alt="REST APIs"> |
+| Frontend Dev | <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"> <img src="https://img.shields.io/badge/Blade%20Templates-24292f?style=flat-square" alt="Blade Templates"> <img src="https://img.shields.io/badge/Mobile%20UI-24292f?style=flat-square" alt="Mobile UI"> |
+| Databases / Datastores | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Backup%20%26%20Restore-24292f?style=flat-square" alt="Backup & Restore"> <img src="https://img.shields.io/badge/pg_dump-24292f?style=flat-square" alt="pg_dump"> |
+| Android | <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio"> <img src="https://img.shields.io/badge/APK%20Building-24292f?style=flat-square" alt="APK Building"> <img src="https://img.shields.io/badge/Ubuntu%20proot-24292f?style=flat-square" alt="Ubuntu proot"> <img src="https://img.shields.io/badge/RedTerm-24292f?style=flat-square" alt="RedTerm"> <img src="https://img.shields.io/badge/Termux-24292f?style=flat-square" alt="Termux"> |
+| Security / OSINT | <img src="https://img.shields.io/badge/OSINT-24292f?style=flat-square" alt="OSINT"> <img src="https://img.shields.io/badge/Data%20Breach%20Research-24292f?style=flat-square" alt="Data Breach Research"> <img src="https://img.shields.io/badge/Leak%20Monitoring-24292f?style=flat-square" alt="Leak Monitoring"> <img src="https://img.shields.io/badge/Fraud%20%26%20Risk%20Checks-24292f?style=flat-square" alt="Fraud & Risk Checks"> <img src="https://img.shields.io/badge/VPN%20/%20Proxy%20Detection-24292f?style=flat-square" alt="VPN / Proxy Detection"> <img src="https://img.shields.io/badge/API%20Key%20Security-24292f?style=flat-square" alt="API Key Security"> |
+| CI/CD & Tools | <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"> |
+| Monitoring & Operations | <img src="https://img.shields.io/badge/Uptime%20Monitoring-24292f?style=flat-square" alt="Uptime Monitoring"> <img src="https://img.shields.io/badge/Alerts-24292f?style=flat-square" alt="Alerts"> <img src="https://img.shields.io/badge/Log%20Analysis-24292f?style=flat-square" alt="Log Analysis"> <img src="https://img.shields.io/badge/Production%20Debugging-24292f?style=flat-square" alt="Production Debugging"> <img src="https://img.shields.io/badge/Incident%20Response-24292f?style=flat-square" alt="Incident Response"> <img src="https://img.shields.io/badge/Multi--Server%20Fleet-24292f?style=flat-square" alt="Multi-Server Fleet"> <img src="https://img.shields.io/badge/Stats%20%26%20Analytics-24292f?style=flat-square" alt="Stats & Analytics"> |
+| Others / Misc | <img src="https://img.shields.io/badge/Payment%20APIs-24292f?style=flat-square" alt="Payment APIs"> <img src="https://img.shields.io/badge/USDT%20Crypto%20Payments-24292f?style=flat-square" alt="USDT Crypto Payments"> <img src="https://img.shields.io/badge/FaucetPay-24292f?style=flat-square" alt="FaucetPay"> <img src="https://img.shields.io/badge/CCPayment-24292f?style=flat-square" alt="CCPayment"> <img src="https://img.shields.io/badge/Shortlink%20Systems-24292f?style=flat-square" alt="Shortlink Systems"> <img src="https://img.shields.io/badge/Offerwalls-24292f?style=flat-square" alt="Offerwalls"> <img src="https://img.shields.io/badge/SEO-24292f?style=flat-square" alt="SEO"> <img src="https://img.shields.io/badge/Ad%20Networks-24292f?style=flat-square" alt="Ad Networks"> <img src="https://img.shields.io/badge/Community%20Management-24292f?style=flat-square" alt="Community Management"> |
 
 ## Skills
 
@@ -305,28 +304,26 @@ Stats & Analytics Reporting
 
 </details>
 
-## Tech Stack
+## Flagship Project — Skipcha
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white" alt="Laravel">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/ONNX-005CED?logo=onnx&logoColor=white" alt="ONNX">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white" alt="OpenCV">
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white" alt="Playwright">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?logo=oracle&logoColor=white" alt="Oracle Cloud">
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare">
-  <img src="https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=white" alt="Telegram">
-</p>
+**[skipcha.online](https://skipcha.online)** is a captcha-solving API, 2captcha-compatible, with 22+ live methods and per-solve billing. It runs in production on lean VPS hosts with its own key management, rate limiting, and payment flow.
 
-## GitHub Stats
+**Methods include:** Turnstile, hCaptcha, reCAPTCHA, IconCaptcha, Slider, Rotation, pCaptcha, Shortlink, AdCoins, AdsLab, Match Icon, VTurn, MonsterFaucet, FaucetPayMe, PlayNXC, LuckyWatch, RollerCoin, AntiBotLinks, TextCaptcha, WAF Captcha, EarnLoop and more.
+
+**Pricing:** from 0.20 tokens per solve. 1 USDT = 10,000 tokens.
+
+## Projects
+
+| Project | What it is | Tech |
+|---------|------------|------|
+| [skipcha.online](https://skipcha.online) | Captcha-solving API, 22+ methods, 2captcha-compatible | Go, Python, PostgreSQL |
+| Skipcha Terminal | Android terminal app, Ubuntu proot, file manager, AI assistant theme — public repo coming | Kotlin, Android, proot |
+| [pakweb](https://pakweb.dev) | Personal portfolio, live at pakweb.dev | Go |
+| [launcher](https://github.com/AbdulQayoomBoohar/launcher) | B.A.S Bot Manager V2.0 — shortlink bypass, PTC, faucets and captcha solving | Python |
+| [termuxchromium](https://github.com/AbdulQayoomBoohar/termuxchromium) | Chromium v146 for Termux (aarch64) with a one-command automation setup | Python, Termux |
+| [tools](https://github.com/AbdulQayoomBoohar/tools) | Essential tools and utilities, incl. the Investly Android app | Kotlin |
+
+## My GitHub Stats
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdulQayoomBoohar&theme=tokyonight" alt="GitHub profile details">
@@ -339,12 +336,5 @@ Stats & Analytics Reporting
 </p>
 
 ---
-
-## Get in Touch
-
-- Website: [skipcha.online](https://skipcha.online)
-- Portfolio: [pakweb.dev](https://pakweb.dev)
-- Telegram: [@skipchasupport](https://t.me/skipchasupport)
-- X: [@pakwebdev](https://x.com/pakwebdev)
 
 <p align="center"><i>Building lean systems that punch above their weight.</i></p>
