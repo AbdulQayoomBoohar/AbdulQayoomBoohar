@@ -5,8 +5,6 @@
 - I'm currently working on: **Skipcha API**, AI vision models and Telegram bots
 - I'm currently building: **Skipcha Terminal** — Android terminal app
 - Ask me about: AI fine-tuning, Python, Go, PHP, Laravel, Node.js, Kotlin, Android development, AWS, Oracle Cloud, Cloudflare, Docker, Telegram bots, REST APIs
-- I run live services 24/7 for real users, on lean VPS servers
-- Based in Pakistan
 
 <table align="center">
   <tr>
@@ -81,7 +79,7 @@
 | SQL | <img src="assets/meters/sql.svg" alt="SQL 85%" width="320"> |
 | Shell Scripting (Bash) | <img src="assets/meters/shell-scripting-bash.svg" alt="Bash Scripting 85%" width="320"> |
 | Android Development (Kotlin) | <img src="assets/meters/android-development-kotlin.svg" alt="Kotlin / Android 70%" width="320"> |
-| Android Build Systems (Gradle / CI-CD) | <img src="assets/meters/android-build-systems-gradle-ci-cd.svg" alt="APK App Building (Gradle / GitHub Actions) 80%" width="320"> |
+| Android Build Systems (Gradle / CI-CD) | <img src="assets/meters/android-build-systems-gradle-ci-cd.svg" alt="Android Build Systems (Gradle / CI-CD) 80%" width="320"> |
 | C++ / Android NDK | <img src="assets/meters/c-android-ndk.svg" alt="C / C++ (Native / NDK) 60%" width="320"> |
 
 ### Web, APIs & Bots
