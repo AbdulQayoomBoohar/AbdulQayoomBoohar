@@ -8,9 +8,22 @@
 - I run live services 24/7 for real users, on lean VPS servers
 - Based in Pakistan
 
+<table align="center">
+  <tr>
+    <td align="center" width="220">
+      <a href="https://skipcha.online"><img src="assets/skipcha-logo.png" alt="Skipcha" width="96" height="96"></a><br>
+      <a href="https://skipcha.online"><b>Skipcha</b></a><br>
+      <a href="https://skipcha.online">skipcha.online</a>
+    </td>
+    <td align="center" width="220">
+      <a href="https://pakweb.dev"><img src="assets/pakweb-logo.png" alt="My Portfolio" width="96" height="96"></a><br>
+      <a href="https://pakweb.dev"><b>My Portfolio</b></a><br>
+      <a href="https://pakweb.dev">pakweb.dev</a>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <a href="https://skipcha.online"><img src="https://img.shields.io/badge/Skipcha-skipcha.online-2ea44f?style=for-the-badge" alt="Skipcha"></a>
-  <a href="https://pakweb.dev"><img src="https://img.shields.io/badge/Portfolio-pakweb.dev-0078d4?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://t.me/skipchasupport"><img src="https://img.shields.io/badge/Telegram-@skipchasupport-26a5e4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="https://github.com/AbdulQayoomBoohar"><img src="https://img.shields.io/badge/GitHub-AbdulQayoomBoohar-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://x.com/pakwebdev"><img src="https://img.shields.io/badge/X-@pakwebdev-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
