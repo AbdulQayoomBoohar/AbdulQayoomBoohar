@@ -8,17 +8,13 @@
 - I run live services 24/7 for real users, on lean VPS servers
 - Based in Pakistan
 
-| My Website | My Portfolio | Contact |
-|---|---|---|
-| **[Skipcha](https://skipcha.online)** | **[pakweb.dev](https://pakweb.dev)** | **[Telegram](https://t.me/skipchasupport)** |
-
-**Contact me:**
-
-<p>
-  <a href="https://t.me/skipchasupport"><img src="https://img.shields.io/badge/Telegram-@skipchasupport-26a5e4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://x.com/pakwebdev"><img src="https://img.shields.io/badge/X-@pakwebdev-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://facebook.com/abdulqayoombooharpage"><img src="https://img.shields.io/badge/Facebook-Page-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
-  <a href="https://pakweb.dev"><img src="https://img.shields.io/badge/Portfolio-pakweb.dev-0078d4?style=flat-square" alt="Portfolio"></a>
+<p align="center">
+  <a href="https://skipcha.online"><img src="https://img.shields.io/badge/Skipcha-skipcha.online-2ea44f?style=for-the-badge" alt="Skipcha"></a>
+  <a href="https://pakweb.dev"><img src="https://img.shields.io/badge/Portfolio-pakweb.dev-0078d4?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://t.me/skipchasupport"><img src="https://img.shields.io/badge/Telegram-@skipchasupport-26a5e4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://github.com/AbdulQayoomBoohar"><img src="https://img.shields.io/badge/GitHub-AbdulQayoomBoohar-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://x.com/pakwebdev"><img src="https://img.shields.io/badge/X-@pakwebdev-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://facebook.com/abdulqayoombooharpage"><img src="https://img.shields.io/badge/Facebook-Page-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
 </p>
 
 **Toolset**
