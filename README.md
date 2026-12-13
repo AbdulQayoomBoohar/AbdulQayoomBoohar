@@ -3,7 +3,7 @@
 **AI Engineer / Web / Automation / Cloud Engineer**
 
 - I'm currently working on: **Skipcha API**, AI vision models and Telegram bots
-- I'm currently building: **Skipcha Terminal** — Android terminal app with Ubuntu proot
+- I'm currently building: **Skipcha Terminal** — Android terminal app
 - Ask me about: AI fine-tuning, Python, Go, PHP, Laravel, Node.js, Kotlin, APK app building, AWS, Oracle Cloud, Cloudflare, Docker, Telegram bots, REST APIs, OSINT
 - I run live services 24/7 for real users, on lean VPS servers
 - Based in Pakistan
@@ -33,7 +33,7 @@
 | Programming / Backend | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel"> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/REST%20APIs-2ea44f?style=flat-square" alt="REST APIs"> |
 | Frontend Dev | <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"> <img src="https://img.shields.io/badge/Blade%20Templates-24292f?style=flat-square" alt="Blade Templates"> <img src="https://img.shields.io/badge/Mobile%20UI-24292f?style=flat-square" alt="Mobile UI"> |
 | Databases / Datastores | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Backup%20%26%20Restore-24292f?style=flat-square" alt="Backup & Restore"> <img src="https://img.shields.io/badge/pg_dump-24292f?style=flat-square" alt="pg_dump"> |
-| Android / APK App Building | <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio"> <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" alt="Gradle"> <img src="https://img.shields.io/badge/GitHub%20Actions%20APK%20Builds-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions APK Builds"> <img src="https://img.shields.io/badge/APK%20Building%20%26%20Signing-24292f?style=flat-square" alt="APK Building & Signing"> <img src="https://img.shields.io/badge/Android%20NDK-24292f?style=flat-square" alt="Android NDK"> <img src="https://img.shields.io/badge/CMake-24292f?style=flat-square" alt="CMake"> <img src="https://img.shields.io/badge/Ubuntu%20proot-24292f?style=flat-square" alt="Ubuntu proot"> <img src="https://img.shields.io/badge/RedTerm-24292f?style=flat-square" alt="RedTerm"> <img src="https://img.shields.io/badge/Termux-24292f?style=flat-square" alt="Termux"> |
+| Android / APK App Building | <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio"> <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" alt="Gradle"> <img src="https://img.shields.io/badge/GitHub%20Actions%20APK%20Builds-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions APK Builds"> <img src="https://img.shields.io/badge/APK%20Building%20%26%20Signing-24292f?style=flat-square" alt="APK Building & Signing"> <img src="https://img.shields.io/badge/Android%20NDK-24292f?style=flat-square" alt="Android NDK"> <img src="https://img.shields.io/badge/CMake-24292f?style=flat-square" alt="CMake"> |
 | Security / OSINT | <img src="https://img.shields.io/badge/OSINT-24292f?style=flat-square" alt="OSINT"> <img src="https://img.shields.io/badge/Data%20Breach%20Research-24292f?style=flat-square" alt="Data Breach Research"> <img src="https://img.shields.io/badge/Leak%20Monitoring-24292f?style=flat-square" alt="Leak Monitoring"> <img src="https://img.shields.io/badge/Fraud%20%26%20Risk%20Checks-24292f?style=flat-square" alt="Fraud & Risk Checks"> <img src="https://img.shields.io/badge/VPN%20/%20Proxy%20Detection-24292f?style=flat-square" alt="VPN / Proxy Detection"> <img src="https://img.shields.io/badge/API%20Key%20Security-24292f?style=flat-square" alt="API Key Security"> |
 | CI/CD & Tools | <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"> |
 | Monitoring & Operations | <img src="https://img.shields.io/badge/Uptime%20Monitoring-24292f?style=flat-square" alt="Uptime Monitoring"> <img src="https://img.shields.io/badge/Alerts-24292f?style=flat-square" alt="Alerts"> <img src="https://img.shields.io/badge/Log%20Analysis-24292f?style=flat-square" alt="Log Analysis"> <img src="https://img.shields.io/badge/Production%20Debugging-24292f?style=flat-square" alt="Production Debugging"> <img src="https://img.shields.io/badge/Incident%20Response-24292f?style=flat-square" alt="Incident Response"> <img src="https://img.shields.io/badge/Multi--Server%20Fleet-24292f?style=flat-square" alt="Multi-Server Fleet"> <img src="https://img.shields.io/badge/Stats%20%26%20Analytics-24292f?style=flat-square" alt="Stats & Analytics"> |
@@ -41,72 +41,74 @@
 
 ## Skills
 
+<p align="center"><img src="https://skillicons.dev/icons?i=python,go,php,laravel,nodejs,js,ts,kotlin,java,c,cpp,html,css,tailwind,bootstrap,postgres,mysql,sqlite,docker,linux,ubuntu,nginx,aws,cloudflare,git,github,githubactions,vscode,androidstudio,pytorch,opencv,flask,fastapi,bash,gradle,cmake&perline=12" alt="Skill icons"></p>
+
 ### AI / Machine Learning
 
 | Skill | Level |
 |---|---|
-| AI Fine-Tuning (Vision Models) | `█████████░ 90%` |
-| Dataset Collection & Labelling | `██████████ 95%` |
-| ONNX Export & Optimisation | `█████████░ 90%` |
-| OpenCV | `████████░░ 85%` |
-| PyTorch | `████████░░ 80%` |
-| LLM / Vision LLM Integration | `████████░░ 85%` |
-| AI Chatbots & Support Agents | `████████░░ 85%` |
-| Prompt Engineering | `████████░░ 85%` |
-| Model Training (Colab / Kaggle) | `████████░░ 85%` |
+| AI Fine-Tuning (Vision Models) | <img src="assets/meters/ai-fine-tuning-vision-models.svg" alt="AI Fine-Tuning (Vision Models) 90%" width="320"> |
+| Dataset Collection & Labelling | <img src="assets/meters/dataset-collection-labelling.svg" alt="Dataset Collection &amp; Labelling 95%" width="320"> |
+| ONNX Export & Optimisation | <img src="assets/meters/onnx-export-optimisation.svg" alt="ONNX Export &amp; Optimisation 90%" width="320"> |
+| OpenCV | <img src="assets/meters/opencv.svg" alt="OpenCV 85%" width="320"> |
+| PyTorch | <img src="assets/meters/pytorch.svg" alt="PyTorch 80%" width="320"> |
+| LLM / Vision LLM Integration | <img src="assets/meters/llm-vision-llm-integration.svg" alt="LLM / Vision LLM Integration 85%" width="320"> |
+| AI Chatbots & Support Agents | <img src="assets/meters/ai-chatbots-support-agents.svg" alt="AI Chatbots &amp; Support Agents 85%" width="320"> |
+| Prompt Engineering | <img src="assets/meters/prompt-engineering.svg" alt="Prompt Engineering 85%" width="320"> |
+| Model Training (Colab / Kaggle) | <img src="assets/meters/model-training-colab-kaggle.svg" alt="Model Training (Colab / Kaggle) 85%" width="320"> |
 
 ### Programming
 
 | Skill | Level |
 |---|---|
-| Python | `██████████ 95%` |
-| Go | `█████████░ 90%` |
-| PHP | `████████░░ 85%` |
-| Laravel | `████████░░ 85%` |
-| Node.js | `███████░░░ 70%` |
-| TypeScript | `██████░░░░ 60%` |
-| JavaScript | `████████░░ 75%` |
-| HTML / CSS | `████████░░ 80%` |
-| SQL | `████████░░ 85%` |
-| Bash Scripting | `████████░░ 85%` |
-| Kotlin / Android | `███████░░░ 70%` |
-| APK App Building (Gradle / GitHub Actions) | `████████░░ 80%` |
-| C / C++ (Native / NDK) | `██████░░░░ 60%` |
+| Python | <img src="assets/meters/python.svg" alt="Python 95%" width="320"> |
+| Go | <img src="assets/meters/go.svg" alt="Go 90%" width="320"> |
+| PHP | <img src="assets/meters/php.svg" alt="PHP 85%" width="320"> |
+| Laravel | <img src="assets/meters/laravel.svg" alt="Laravel 85%" width="320"> |
+| Node.js | <img src="assets/meters/node-js.svg" alt="Node.js 70%" width="320"> |
+| TypeScript | <img src="assets/meters/typescript.svg" alt="TypeScript 60%" width="320"> |
+| JavaScript | <img src="assets/meters/javascript.svg" alt="JavaScript 75%" width="320"> |
+| HTML / CSS | <img src="assets/meters/html-css.svg" alt="HTML / CSS 80%" width="320"> |
+| SQL | <img src="assets/meters/sql.svg" alt="SQL 85%" width="320"> |
+| Bash Scripting | <img src="assets/meters/bash-scripting.svg" alt="Bash Scripting 85%" width="320"> |
+| Kotlin / Android | <img src="assets/meters/kotlin-android.svg" alt="Kotlin / Android 70%" width="320"> |
+| APK App Building (Gradle / GitHub Actions) | <img src="assets/meters/apk-app-building-gradle-github-actions.svg" alt="APK App Building (Gradle / GitHub Actions) 80%" width="320"> |
+| C / C++ (Native / NDK) | <img src="assets/meters/c-c-native-ndk.svg" alt="C / C++ (Native / NDK) 60%" width="320"> |
 
 ### Web, APIs & Bots
 
 | Skill | Level |
 |---|---|
-| REST API Development | `██████████ 95%` |
-| Telegram Bots | `██████████ 95%` |
-| Browser Automation | `█████████░ 90%` |
-| Web Scraping | `█████████░ 90%` |
-| Automation & Cron Jobs | `██████████ 95%` |
-| Payment API Integration | `████████░░ 85%` |
-| Admin Panels & Dashboards | `████████░░ 85%` |
+| REST API Development | <img src="assets/meters/rest-api-development.svg" alt="REST API Development 95%" width="320"> |
+| Telegram Bots | <img src="assets/meters/telegram-bots.svg" alt="Telegram Bots 95%" width="320"> |
+| Browser Automation | <img src="assets/meters/browser-automation.svg" alt="Browser Automation 90%" width="320"> |
+| Web Scraping | <img src="assets/meters/web-scraping.svg" alt="Web Scraping 90%" width="320"> |
+| Automation & Cron Jobs | <img src="assets/meters/automation-cron-jobs.svg" alt="Automation &amp; Cron Jobs 95%" width="320"> |
+| Payment API Integration | <img src="assets/meters/payment-api-integration.svg" alt="Payment API Integration 85%" width="320"> |
+| Admin Panels & Dashboards | <img src="assets/meters/admin-panels-dashboards.svg" alt="Admin Panels &amp; Dashboards 85%" width="320"> |
 
 ### Cloud & Servers
 
 | Skill | Level |
 |---|---|
-| Linux VPS / Ubuntu | `█████████░ 90%` |
-| Cloudflare | `█████████░ 90%` |
-| AWS (EC2, CloudFront, IAM) | `████████░░ 80%` |
-| Oracle Cloud (OCI) | `████████░░ 80%` |
-| Nginx | `████████░░ 85%` |
-| Docker | `████████░░ 75%` |
-| Git & GitHub | `████████░░ 85%` |
-| PostgreSQL | `████████░░ 85%` |
-| MySQL | `████████░░ 80%` |
+| Linux VPS / Ubuntu | <img src="assets/meters/linux-vps-ubuntu.svg" alt="Linux VPS / Ubuntu 90%" width="320"> |
+| Cloudflare | <img src="assets/meters/cloudflare.svg" alt="Cloudflare 90%" width="320"> |
+| AWS (EC2, CloudFront, IAM) | <img src="assets/meters/aws-ec2-cloudfront-iam.svg" alt="AWS (EC2, CloudFront, IAM) 80%" width="320"> |
+| Oracle Cloud (OCI) | <img src="assets/meters/oracle-cloud-oci.svg" alt="Oracle Cloud (OCI) 80%" width="320"> |
+| Nginx | <img src="assets/meters/nginx.svg" alt="Nginx 85%" width="320"> |
+| Docker | <img src="assets/meters/docker.svg" alt="Docker 75%" width="320"> |
+| Git & GitHub | <img src="assets/meters/git-github.svg" alt="Git &amp; GitHub 85%" width="320"> |
+| PostgreSQL | <img src="assets/meters/postgresql.svg" alt="PostgreSQL 85%" width="320"> |
+| MySQL | <img src="assets/meters/mysql.svg" alt="MySQL 80%" width="320"> |
 
 ### Security / OSINT
 
 | Skill | Level |
 |---|---|
-| OSINT | `████████░░ 80%` |
-| Data Breach Research & Leak Monitoring | `████████░░ 80%` |
-| Fraud & Risk Checks | `████████░░ 80%` |
-| VPN / Proxy / IP Detection | `████████░░ 85%` |
+| OSINT | <img src="assets/meters/osint.svg" alt="OSINT 80%" width="320"> |
+| Data Breach Research & Leak Monitoring | <img src="assets/meters/data-breach-research-leak-monitoring.svg" alt="Data Breach Research &amp; Leak Monitoring 80%" width="320"> |
+| Fraud & Risk Checks | <img src="assets/meters/fraud-risk-checks.svg" alt="Fraud &amp; Risk Checks 80%" width="320"> |
+| VPN / Proxy / IP Detection | <img src="assets/meters/vpn-proxy-ip-detection.svg" alt="VPN / Proxy / IP Detection 85%" width="320"> |
 
 <details>
 <summary><b>Full skills list (click to open)</b></summary>
@@ -226,7 +228,7 @@ MySQL
 Database Backup & Restore
 
 OTHER
-Android App Development (Terminal / Ubuntu proot)
+Android App Development
 UI Design from Mockups
 SEO Basics
 Google AdSense
@@ -266,9 +268,6 @@ SQLite
 
 ANDROID
 Android APK Development
-Android Terminal Apps
-Ubuntu proot on Android
-RedTerm
 APK Building & Testing
 Mobile UI Design
 
@@ -323,7 +322,7 @@ Stats & Analytics Reporting
 | Project | What it is | Tech |
 |---------|------------|------|
 | [skipcha.online](https://skipcha.online) | Captcha-solving API, 22+ methods, 2captcha-compatible | Go, Python, PostgreSQL |
-| Skipcha Terminal | Android terminal app, Ubuntu proot, file manager, AI assistant theme — public repo coming | Kotlin, Android, proot |
+| Skipcha Terminal | Android terminal app, file manager, AI assistant theme — public repo coming | Kotlin, Android |
 | [pakweb](https://pakweb.dev) | Personal portfolio, live at pakweb.dev | Go |
 | [launcher](https://github.com/AbdulQayoomBoohar/launcher) | B.A.S Bot Manager V2.0 — shortlink bypass, PTC, faucets and captcha solving | Python |
 | [termuxchromium](https://github.com/AbdulQayoomBoohar/termuxchromium) | Chromium v146 for Termux (aarch64) with a one-command automation setup | Python, Termux |
