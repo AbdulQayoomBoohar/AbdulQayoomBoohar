@@ -4,7 +4,7 @@
 
 - I'm currently working on: **Skipcha API**, AI vision models and Telegram bots
 - I'm currently building: **Skipcha Terminal** — Android terminal app
-- Ask me about: AI fine-tuning, Python, Go, PHP, Laravel, Node.js, Kotlin, APK app building, AWS, Oracle Cloud, Cloudflare, Docker, Telegram bots, REST APIs
+- Ask me about: AI fine-tuning, Python, Go, PHP, Laravel, Node.js, Kotlin, Android development, AWS, Oracle Cloud, Cloudflare, Docker, Telegram bots, REST APIs
 - I run live services 24/7 for real users, on lean VPS servers
 - Based in Pakistan
 
