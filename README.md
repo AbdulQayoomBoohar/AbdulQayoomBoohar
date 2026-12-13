@@ -112,24 +112,6 @@
 
 
 
-## Flagship Project — Skipcha
-
-**[skipcha.online](https://skipcha.online)** is a captcha-solving API, 2captcha-compatible, with 22+ live methods and per-solve billing. It runs in production on lean VPS hosts with its own key management, rate limiting, and payment flow.
-
-**Methods include:** Turnstile, hCaptcha, reCAPTCHA, IconCaptcha, Slider, Rotation, pCaptcha, Shortlink, AdCoins, AdsLab, Match Icon, VTurn, MonsterFaucet, FaucetPayMe, PlayNXC, LuckyWatch, RollerCoin, AntiBotLinks, TextCaptcha, WAF Captcha, EarnLoop and more.
-
-**Pricing:** from 0.20 tokens per solve. 1 USDT = 10,000 tokens.
-
-## Projects
-
-| Project | What it is | Tech |
-|---------|------------|------|
-| [skipcha.online](https://skipcha.online) | Captcha-solving API, 22+ methods, 2captcha-compatible | Go, Python, PostgreSQL |
-| Skipcha Terminal | Android terminal app, file manager, AI assistant theme — public repo coming | Kotlin, Android |
-| [pakweb](https://pakweb.dev) | Personal portfolio, live at pakweb.dev | Go |
-| [launcher](https://github.com/AbdulQayoomBoohar/launcher) | B.A.S Bot Manager V2.0 — shortlink bypass, PTC, faucets and captcha solving | Python |
-| [termuxchromium](https://github.com/AbdulQayoomBoohar/termuxchromium) | Chromium v146 for Termux (aarch64) with a one-command automation setup | Python, Termux |
-| [tools](https://github.com/AbdulQayoomBoohar/tools) | Essential tools and utilities, incl. the Investly Android app | Kotlin |
 
 ## My GitHub Stats
 
